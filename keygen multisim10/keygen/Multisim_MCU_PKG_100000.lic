@@ -1,0 +1,9 @@
+SERVER THIS_HOST ANY 27000
+VENDOR nilm
+PACKAGE Multisim_MCU_PKG nilm 10.0000 COMPONENTS=Multisim_MCUModule \
+	SIGN=B7F4A1E66378
+INCREMENT Multisim_MCU_PKG nilm 10.0000 permanent uncounted \
+	VENDOR_STRING=F4CG HOSTID=7071bcc00ab9 \
+	vendor_info="TYPE=Module \
+	URL=http://digital.ni.com/express.nsf/bycode/exxm8t LABEL=MCU \
+	Module" TS_OK SIGN=1F1849826542

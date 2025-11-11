@@ -1,0 +1,11 @@
+SERVER THIS_HOST ANY 27000
+VENDOR nilm
+PACKAGE Ultiboard_ProPower_PKG nilm 10.0000 \
+	COMPONENTS="Ultiboard_Core Ultiboard_ProPower" \
+	SIGN=34B06F0AB8E4
+INCREMENT Ultiboard_ProPower_PKG nilm 10.0000 permanent uncounted \
+	VENDOR_STRING=F4CG HOSTID=7071bcda626c \
+	vendor_info="TYPE=Application \
+	URL=http://digital.ni.com/express.nsf/bycode/exi5cc \
+	LABEL=Power Pro Edition FAMILY=Ultiboard_Family_100000" TS_OK \
+	SIGN=4575A58E197A

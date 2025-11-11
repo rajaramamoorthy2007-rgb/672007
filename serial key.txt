@@ -1,0 +1,8 @@
+<html>
+<head><title> HTML forms</title></head>
+<h1>HTML FORMS</h1><br>
+<form>
+<lable for="user"> ENTER THE  USER NAME : </lable>
+<input type="text" id="user" name="user" value="modumuttiii">
+<>
+</html>
